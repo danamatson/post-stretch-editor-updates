@@ -4,7 +4,7 @@
       <p>PostStretchEditor, a PixInsight module.</p>
    </description>
    <platform os="windows" arch="x64" version="1.9.6:1.9.6">
-      <package fileName="PostStretchEditor-20261228034437-windows-x64.zip" sha1="262ffa6c3203b2df2e23e05c127e12ed19a3d599" type="module" releaseDate="20261228034437">
+      <package fileName="PostStretchEditor-20261228045931-windows-x64.zip" sha1="139c923b593d63d9d5fa4ec56b03edbf177c4d9f" type="module" releaseDate="20261228045931">
          <title>PostStretchEditor 1.0.0 (windows-x64)</title>
          <description>
             <p>Adjustments for stretched images: Process &gt; IntensityTransformations &gt; PostStretchEditor. Restart PixInsight after the update.</p>
@@ -12,7 +12,7 @@
       </package>
    </platform>
    <platform os="macosx" arch="arm64" version="1.9.6:1.9.6">
-      <package fileName="PostStretchEditor-20261228034437-macosx-arm64.zip" sha1="b9079aed82d20c5508b28984db4fb8de147b5fb0" type="module" releaseDate="20261228034437">
+      <package fileName="PostStretchEditor-20261228045931-macosx-arm64.zip" sha1="7ec89dd0fbae865ac669bb48740d22d255e86186" type="module" releaseDate="20261228045931">
          <title>PostStretchEditor 1.0.0 (macosx-arm64)</title>
          <description>
             <p>Adjustments for stretched images: Process &gt; IntensityTransformations &gt; PostStretchEditor. Restart PixInsight after the update.</p>
@@ -20,7 +20,7 @@
       </package>
    </platform>
    <platform os="macosx" arch="x64" version="1.9.6:1.9.6">
-      <package fileName="PostStretchEditor-20261228034437-macosx-x64.zip" sha1="a1f059c92ad29352327e351dfbaad09530bedd03" type="module" releaseDate="20261228034437">
+      <package fileName="PostStretchEditor-20261228045931-macosx-x64.zip" sha1="41e19b5d934c4fc2a0ae001c60f5c90243f89dfd" type="module" releaseDate="20261228045931">
          <title>PostStretchEditor 1.0.0 (macosx-x64)</title>
          <description>
             <p>Adjustments for stretched images: Process &gt; IntensityTransformations &gt; PostStretchEditor. Restart PixInsight after the update.</p>
@@ -28,4 +28,4 @@
       </package>
    </platform>
 </xri>
-<Signature developerId="3525815166608486" timestamp="2026-12-28T03:44:38.792Z" encoding="Base64">qdxtFoNE/oPBRngG1MaIH9pi5H5V4H4vgA9GFPT14+QgrqFrnbYSVR2O7841Ew9MWPMJY7IfoRpeIpuEbV23BA==</Signature>
+<Signature developerId="3525815166608486" timestamp="2026-12-28T05:01:31.382Z" encoding="Base64">6GYSTALbLMiEYdeJCL84wPj/tKjM8dFZJ1gAIU5uHZks63wi1pqh/6dhjwmyiSLJuomT9lIyK8JAjuvWg4ZtAQ==</Signature>
