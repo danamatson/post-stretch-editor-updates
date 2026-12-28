@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xri version="1.0">
+   <description>
+      <p>PostStretchEditor, a PixInsight module.</p>
+   </description>
+   <platform os="windows" arch="x64" version="1.9.6:1.9.6">
+      <package fileName="PostStretchEditor-20261228000447-windows-x64.zip" sha1="c89888a6132610a37601204812af3ffe9796edf5" type="module" releaseDate="20261228000447">
+         <title>PostStretchEditor 1.0.0 (windows-x64)</title>
+         <description>
+            <p>Adjustments for stretched images: Process &gt; IntensityTransformations &gt; PostStretchEditor. Restart PixInsight after the update.</p>
+         </description>
+      </package>
+   </platform>
+   <platform os="macosx" arch="arm64" version="1.9.6:1.9.6">
+      <package fileName="PostStretchEditor-20261228000447-macosx-arm64.zip" sha1="ecac5c5c99883c4b987924f2253d608988b97bbd" type="module" releaseDate="20261228000447">
+         <title>PostStretchEditor 1.0.0 (macosx-arm64)</title>
+         <description>
+            <p>Adjustments for stretched images: Process &gt; IntensityTransformations &gt; PostStretchEditor. Restart PixInsight after the update.</p>
+         </description>
+      </package>
+   </platform>
+   <platform os="macosx" arch="x64" version="1.9.6:1.9.6">
+      <package fileName="PostStretchEditor-20261228000447-macosx-x64.zip" sha1="5dc845777859d3292eae7bf3d21a221a84f33179" type="module" releaseDate="20261228000447">
+         <title>PostStretchEditor 1.0.0 (macosx-x64)</title>
+         <description>
+            <p>Adjustments for stretched images: Process &gt; IntensityTransformations &gt; PostStretchEditor. Restart PixInsight after the update.</p>
+         </description>
+      </package>
+   </platform>
+</xri>
+<Signature developerId="3525815166608486" timestamp="2026-12-28T00:04:48.016Z" encoding="Base64">c75YBA0Rco8PyRxXaPd1cMfLoTsp63aQvJMT6w/wGQo8N7ilTtshYkCyiwv/fgV7DKxFDqztE+eF39FS4kDwBA==</Signature>
